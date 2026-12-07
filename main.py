@@ -12,6 +12,9 @@ LINE = "Tax — because he takes a cut of everything: your food, your chair, you
 
 
 def main():
+    # The brief demands exactly one line of plain text — enforce it
+    # rather than trusting the constant by eye.
+    assert "\n" not in LINE, "entry must print exactly one line"
     print(LINE)
 
 
